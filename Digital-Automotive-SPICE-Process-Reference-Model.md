@@ -3,3 +3,6 @@ It consists of the following pages:
 * Introduction (context and puprose of the product)
 * How to use it
 * Related tools
+
+![](https://alef1986.github.io/ASPICE-Archi/WikiImages/GephiASPICE.png)
+_This image represents a visualisation of the model contents. Created with [Gephi](https://gephi.org/) using the model itself._
