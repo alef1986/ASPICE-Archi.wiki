@@ -1,7 +1,7 @@
 Welcome to the Digital Automotive SPICE Process Reference Model wiki!
 It consists of the following pages:
 * [Introduction](https://github.com/alef1986/ASPICE-Archi/wiki/Introduction) (context and puprose of the product)
-* [Related tools](https://github.com/alef1986/ASPICE-Archi/wiki/How-to-use-it) (what tools you need to use it)
+* [Related tools](https://github.com/alef1986/ASPICE-Archi/wiki/Related-tools) (what tools you need to use it)
 * How to use it
 
 ![](https://alef1986.github.io/ASPICE-Archi/WikiImages/GephiASPICE.png)
