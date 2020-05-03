@@ -1,0 +1,1 @@
+This section will contain the description of specific use cases of the digital Automotive SPICE model.
