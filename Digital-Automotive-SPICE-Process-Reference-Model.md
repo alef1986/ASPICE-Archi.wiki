@@ -16,3 +16,4 @@ One of the components of enterprise engineering are process reference models: va
 These process reference models are usually provided as paper documents or PDFs - non-machine-readable information which is difficult to process and start an automated enterprise engineering project based on it.
 
 This project - the Digital Automotive SPICE Process Reference Model - is aimed to fill this gap.
+![](https://alef1986.github.io/ASPICE-Archi/WikiImages/GephiASPICE.png)
