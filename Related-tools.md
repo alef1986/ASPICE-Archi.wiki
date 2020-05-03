@@ -12,4 +12,4 @@ Archi models are single files, though they are stored in the GIT repository as m
 1. to install the coArchi [collaboration plugin](https://www.archimatetool.com/plugins/#coArchi) for the Archi tool
 2. to either clone [the repository](https://github.com/alef1986/ASPICE-Archi/) or request access to it as collaborator.
 
-This will allow you to open the model. As far as Archi supports [scripts](https://www.archimatetool.com/plugins/#jArchi), the model can be automatically processed. In theory this allows a very wide spectrum of applications. They're discussed in detail in the section "Use Cases".
+This will allow you to open the model. As far as Archi supports [scripts](https://www.archimatetool.com/plugins/#jArchi), the model can be automatically processed. In theory this allows a very wide spectrum of applications. They're discussed in detail in the section "[Use cases](https://github.com/alef1986/ASPICE-Archi/wiki/Use-cases)".
