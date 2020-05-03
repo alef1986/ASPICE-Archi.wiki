@@ -5,4 +5,4 @@ It consists of the following pages:
 * Related tools
 
 ![](https://alef1986.github.io/ASPICE-Archi/WikiImages/GephiASPICE.png)
-_This image represents a visualisation of the model contents. Created with [Gephi](https://gephi.org/) using the model itself._
+_This image represents a visualisation of the model contents. Created with [Gephi](https://gephi.org/) using the model itself. Green are work products, orange are processes, yellow are base practices, purple are outcomes._
